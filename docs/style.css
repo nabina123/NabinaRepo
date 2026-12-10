@@ -145,8 +145,8 @@ main {
     box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
 }
 
-.contact-section h2 {
-    margin-top: 0;
+.contact-section {
+    margin-top: 40px;;
 }
 
 .contact-form {
@@ -201,12 +201,13 @@ main {
     outline: 3px solid #007bff;
     outline-offset: 2px;
 }
-.content-container {
+/* .content-container {
     display: flex;
     gap: 40px;
     justify-content: center;
     align-items: flex-start;
-}
+} */
+ 
 @media (max-width: 768px) {
     .content-container {
         flex-direction: column;
