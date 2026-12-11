@@ -70,7 +70,7 @@ searchInput.addEventListener("input", function () {
             project.description.toLowerCase().includes(searchText) ||
             project.category.toLowerCase().includes(searchText)
         );
-
+         
     });
 
     // Display only matching projects
