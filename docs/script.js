@@ -21,3 +21,37 @@ const projects = [
         link: "#"
     }
 ];
+function renderProjects(projectsToDisplay) {
+
+    const container = document.getElementById("project-container");
+
+    container.innerHTML = "";
+
+    projectsToDisplay.forEach(function(project) {
+
+        const card = `
+            <article class="project-card">
+
+                <div class="image-container">
+                    <img src="${project.imageURL}" alt="${project.title}">
+                    <span class="category-badge">${project.category}</span>
+                </div>
+
+                <div class="card-content">
+                    <h2>${project.title}</h2>
+
+                    <p>${project.description}</p>
+
+                    <a href="${project.link}" class="project-button">
+                        View Project
+                    </a>
+                </div>
+
+            </article>
+        `;
+
+        container.innerHTML += card;
+    });
+}
+
+renderProjects(projects);
