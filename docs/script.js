@@ -55,3 +55,24 @@ function renderProjects(projectsToDisplay) {
 }
 
 renderProjects(projects);
+
+
+const searchInput = document.getElementById("project-search");
+
+searchInput.addEventListener("input", function () {
+
+    const searchText = searchInput.value.toLowerCase();
+
+    const filteredProjects = projects.filter(function (project) {
+
+        return (
+            project.title.toLowerCase().includes(searchText) ||
+            project.description.toLowerCase().includes(searchText) ||
+            project.category.toLowerCase().includes(searchText)
+        );
+
+    });
+
+    // Display only matching projects
+    renderProjects(filteredProjects);
+});

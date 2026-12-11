@@ -225,3 +225,22 @@ main {
     gap: 30px;
     justify-content: left;
 }
+
+.search-container {
+    margin-bottom: 30px;
+}
+
+.search-container label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+#project-search {
+    width: 100%;
+    max-width: 400px;
+    padding: 10px;
+    font-size: 16px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
