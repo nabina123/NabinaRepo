@@ -61,18 +61,23 @@ const searchInput = document.getElementById("project-search");
 
 searchInput.addEventListener("input", function () {
 
-    const searchText = searchInput.value.toLowerCase();
+    const searchText = searchInput.value.toLowerCase().trim();
 
     const filteredProjects = projects.filter(function (project) {
 
+        const title = project.title.toLowerCase();
+        const description = project.description.toLowerCase();
+        const category = project.category.toLowerCase();
+
         return (
-            project.title.toLowerCase().includes(searchText) ||
-            project.description.toLowerCase().includes(searchText) ||
-            project.category.toLowerCase().includes(searchText)
+            title.includes(searchText) ||
+            description.includes(searchText) ||
+            category.includes(searchText)
         );
-         
     });
 
-    // Display only matching projects
+    console.log("Search text:", searchText);
+    console.log("Filtered projects:", filteredProjects);
+
     renderProjects(filteredProjects);
 });
