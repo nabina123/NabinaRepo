@@ -10,14 +10,14 @@ const projects = [
         title: "Portfolio Website",
         description: "A personal portfolio website showcasing my projects and skills.",
         category: "Portfolio",
-        imageURL: "Pics/projectPic.jpg",
+        imageURL: "Pics/portfolio.png",
         link: "#"
     },
     {
         title: "Business Website",
         description: "A responsive website designed for a small business.",
         category: "Business",
-        imageURL: "Pics/projectPic.jpg",
+        imageURL: "Pics/business.png",
         link: "#"
     }
 ];
